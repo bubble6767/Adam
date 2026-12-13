@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title description">
+  <title id="title">Q-learning Studio 模块关系</title>
+  <desc id="description">Tkinter 界面调用 Learner 单步接口，读取 Q 表和事件。学习核心按环境规则采样和更新；值迭代仅提供误差与动作匹配的参照，不参与学习器的动作选择。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#244EBA"/></marker>
+    <marker id="purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#7863BA"/></marker>
+  </defs>
+  <rect width="1280" height="620" rx="22" fill="#F3F6FB"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="36" y="41" font-size="14" letter-spacing="2" fill="#244EBA">Q-LEARNING STUDIO / SYSTEM DESIGN</text>
+    <text x="36" y="85" font-size="30" font-weight="700" fill="#172B46">界面负责解释，学习核心负责计算。</text>
+    <rect x="36" y="114" width="1208" height="143" rx="16" fill="#FFFFFF" stroke="#DFE6EF"/>
+    <text x="60" y="150" font-size="21" font-weight="700" fill="#172B46">交互与可视化层</text>
+    <text x="1220" y="150" text-anchor="end" font-size="18" fill="#53657E">qlearning_studio.py · Studio</text>
+    <g font-size="18" fill="#244EBA">
+      <rect x="60" y="177" width="252" height="52" rx="10" fill="#EDF2FF"/><text x="186" y="210" text-anchor="middle">地图与四方向 Q 值</text>
+      <rect x="330" y="177" width="252" height="52" rx="10" fill="#EDF2FF"/><text x="456" y="210" text-anchor="middle">单步、播放与参数</text>
+      <rect x="600" y="177" width="252" height="52" rx="10" fill="#EDF2FF"/><text x="726" y="210" text-anchor="middle">本步事件与公式解释</text>
+      <rect x="870" y="177" width="350" height="52" rx="10" fill="#F2EEFA"/><text x="1045" y="210" text-anchor="middle" fill="#6850AA">RMSE 曲线与动作匹配</text>
+    </g>
+    <g fill="none" stroke="#244EBA" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M240 257V338"/><path d="M650 338V257"/>
+    </g>
+    <text x="256" y="301" font-size="17" fill="#244EBA">调用 step()</text>
+    <text x="634" y="301" text-anchor="end" font-size="17" fill="#244EBA">返回 last 事件与 Q 表</text>
+    <path d="M1050 338V257" fill="none" stroke="#7863BA" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#purple)"/>
+    <text x="1065" y="301" font-size="17" fill="#7863BA">只读评估</text>
+    <rect x="36" y="343" width="748" height="160" rx="16" fill="#FFFFFF" stroke="#DFE6EF"/>
+    <text x="60" y="381" font-size="21" font-weight="700" fill="#172B46">采样学习核心 · Learner</text>
+    <text x="60" y="418" font-size="19" fill="#53657E">ε-greedy 选择 → 随机侧滑 → 环境奖励 → 更新一个 Q(s,a)</text>
+    <text x="60" y="454" font-size="18" fill="#53657E">保留本步旧值、学习率、目标值与新值；界面重绘不触发训练。</text>
+    <text x="60" y="484" font-size="16" fill="#244EBA">qlearning_core.py</text>
+    <rect x="806" y="343" width="438" height="160" rx="16" fill="#FFFFFF" stroke="#DFE6EF"/>
+    <text x="830" y="381" font-size="21" font-weight="700" fill="#6850AA">同环境参照 · 值迭代</text>
+    <text x="830" y="418" font-size="18" fill="#53657E">根据已知规则求 V* 与最优动作集合</text>
+    <text x="830" y="454" font-size="18" fill="#53657E">仅计算评估指标，不为学习器提供动作</text>
+    <text x="830" y="484" font-size="16" fill="#6850AA">reference() / rmse() / matches()</text>
+    <rect x="36" y="527" width="1208" height="60" rx="12" fill="#E8EEF7"/>
+    <text x="60" y="564" font-size="18" fill="#172B46">共同环境规则：4×3 网格 · 80% / 10% / 10% 转移 · 每步 −0.04 · 终点额外 ±1 · γ = 0.95</text>
+  </g>
+</svg>
