@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="460" viewBox="0 0 1320 460" role="img" aria-labelledby="title desc">
+  <title id="title">Q-learning：一次经验，一次更新，一次解释</title>
+  <desc id="desc">学习链路由动作选择、环境采样、Q 值更新和只读界面组成。Q 表反馈到下一次动作选择。已知模型通过值迭代生成参照，只在评估模块中与 Q 表比较，不参与训练。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10243a"/><stop offset="1" stop-color="#171b35"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#73dfce"/></marker>
+    <marker id="muted-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b6a4f4"/></marker>
+  </defs>
+  <rect width="1320" height="460" rx="22" fill="url(#bg)"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="44" y="45" font-size="13" letter-spacing="3" fill="#73dfce">AI PAIR PROGRAMMING / Q-LEARNING LAB</text>
+    <text x="44" y="91" font-size="30" font-weight="700" fill="#f0f5fc">把“看起来在学习”变成“每一步都能解释”</text>
+    <text x="44" y="121" font-size="15" fill="#b7c8dd">Python + Tkinter · 4 × 3 网格世界 · 采样学习与独立评估</text>
+    <g fill="#1c344b" stroke="#3f6278" stroke-width="1.4">
+      <rect x="44" y="166" width="254" height="95" rx="13"/>
+      <rect x="353" y="166" width="254" height="95" rx="13"/>
+      <rect x="662" y="166" width="254" height="95" rx="13"/>
+      <rect x="971" y="166" width="305" height="95" rx="13"/>
+    </g>
+    <g fill="#f0f5fc" font-size="20" font-weight="700">
+      <text x="64" y="201">01 选择动作</text><text x="373" y="201">02 环境采样</text>
+      <text x="682" y="201">03 更新 Q 表</text><text x="991" y="201">04 只读解释与重绘</text>
+    </g>
+    <g fill="#b7c8dd" font-size="14">
+      <text x="64" y="233">ε-greedy · 记录意图 a</text><text x="373" y="233">侧滑 → 下一状态与奖励</text>
+      <text x="682" y="233">只更新 Q(s, a) 一项</text><text x="991" y="233">同一个事件 → 轨迹与公式</text>
+    </g>
+    <g fill="none" stroke="#73dfce" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M298 214H348"/><path d="M607 214H657"/><path d="M916 214H966"/>
+      <path d="M789 166V144H171V161"/>
+    </g>
+    <text x="626" y="137" font-size="12" fill="#73dfce">当前 Q 参与下一次决策</text>
+    <path d="M44 300H1276" stroke="#3b425f" stroke-dasharray="5 6"/>
+    <rect x="44" y="327" width="490" height="71" rx="12" fill="#292945" stroke="#6b5a9b"/>
+    <text x="64" y="355" font-size="18" fill="#e5dcff" font-weight="700">独立参照：同环境值迭代 V*</text>
+    <text x="64" y="380" font-size="13" fill="#c6bcde">读取已知模型求期望；不参与采样学习</text>
+    <path d="M534 362H657" stroke="#b6a4f4" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#muted-arrow)"/>
+    <path d="M789 261V322" stroke="#b6a4f4" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#muted-arrow)"/>
+    <rect x="662" y="327" width="614" height="71" rx="12" fill="#292945" stroke="#6b5a9b"/>
+    <text x="682" y="355" font-size="18" fill="#e5dcff" font-weight="700">评估：max Q 对照 V*，计算 RMSE 与动作匹配数</text>
+    <text x="682" y="380" font-size="13" fill="#c6bcde">只读取 9 个普通状态；不改写 Q，不消耗训练随机数</text>
+    <text x="44" y="434" font-size="13" fill="#a8b8cc">三轮协作主线：环境契约 → 可解释交互 → 最小复现与验证</text>
+  </g>
+</svg>
