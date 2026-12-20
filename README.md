@@ -151,6 +151,7 @@ Adam/
 | [`import/screenshots`](https://github.com/bubble6767/Adam/tree/import/screenshots) | 运行截图提交分支；由 `hyun1102` 提交两张截图，负责人将图片移入 `images/` 后，通过 [PR #2](https://github.com/bubble6767/Adam/pull/2) 合并。 |
 | [`import/diagrams`](https://github.com/bubble6767/Adam/tree/import/diagrams) | 架构与 AI 流程示意图提交分支；由 `zly-rjgc` 提交，负责人修正两张 SVG 的路径后，通过 [PR #3](https://github.com/bubble6767/Adam/pull/3) 合并。 |
 | [`import/ai-log`](https://github.com/bubble6767/Adam/tree/import/ai-log) | 已建立的 AI 日志分支，仍停留在 `e3e41cf`，没有新增提交或对应 PR；实际 AI 日志由 `rafayel71288` 通过 `8c7bb14` 直接提交至 main。 |
+| [`import/studio`](https://github.com/bubble6767/Adam/tree/import/studio) | 核心算法代码第二部分的分支:由`2953624980-prog`提交，负责人通过[PR #5](https://github.com/bubble6767/Adam/pull/5)合并。  |
 
 ### 5.2 核心提交记录 (Commit History) 与冲突解决 (PR)
 
@@ -160,6 +161,8 @@ Adam/
 | `9471d5c` | [PR #3](https://github.com/bubble6767/Adam/pull/3)，已合并。 |
 | `e802674` | [PR #1](https://github.com/bubble6767/Adam/pull/1) 的冲突解决提交。具体冲突和解决见PR1下方的评论[Comment #1](https://github.com/bubble6767/Adam/pull/1#issuecomment-7665713164) |
 | `224d6bb` | [PR #1](https://github.com/bubble6767/Adam/pull/1)，已合并。 |
+| `a838615` | [PR #5](https://github.com/bubble6767/Adam/pull/5)，已合并。 |
+
 
 > **冲突处理说明：** `import/docs` 删除了 `AI_Prompts_Log.md`，而 main 更新了该文件，形成删除／修改冲突。负责人 `bubble6767` 在文档分支合并 main，保留 main 的 AI 日志及文档分支的 README、需求文档修改，以 [`e802674`](https://github.com/bubble6767/Adam/commit/e802674) 提交解决结果；随后通过 [PR #1](https://github.com/bubble6767/Adam/pull/1)，以 [`224d6bb`](https://github.com/bubble6767/Adam/commit/224d6bb) 合并回 main。
 
@@ -185,6 +188,14 @@ Adam/
 | [`7737ddb`](https://github.com/bubble6767/Adam/commit/7737ddb2d05e2855514da52fba962b1d1a5d38bc) | `bubble6767` | Delete images/QLearning.png |
 | [`e802674`](https://github.com/bubble6767/Adam/commit/e802674ba89795007e79e6e6cd55c0347978c12d) | `bubble6767` | merge: 解决文档分支与 main 的 AI 日志冲突 |
 | [`224d6bb`](https://github.com/bubble6767/Adam/commit/224d6bbd44683b3efe30787acbfa5884bb01b3e4) | `bubble6767` | Merge pull request #1 from bubble6767/import/docs |
+| [`68b8628`](https://github.com/bubble6767/Adam/commit/68b862817dd03d650bdf79b07d9b7a103a48a69d) | `bubble6767` | 添加commit Log |
+| [`bad71df`](https://github.com/bubble6767/Adam/commit/bad71dfc1408514c5413d441465f37d6d280af85) | `bubble6767` | 添加 commit Log原始记录 |
+| [`eccaf02`](https://github.com/bubble6767/Adam/commit/eccaf023bbf79703acc19f7155c697e3aa9b460f) | `bubble6767` | 添加演示视频 |
+| [`e345a43`](https://github.com/bubble6767/Adam/commit/e345a436a66320d5869b537aad2bec7b1bdba39c) | `bubble6767` | 更改演示视频名称 |
+| [`7b32b20`](https://github.com/bubble6767/Adam/commit/7b32b205bd9e5a16ae6d88c59e420bfbe865548d) | `2953624980-prog` | Add files via upload |
+| [`df188d4`](https://github.com/bubble6767/Adam/commit/df188d480c86667e9190e5969943ea65a201c9f4) | `bubble6767` | Merge pull request #4 from bubble6767/import/studio |
+| [`a838615`](https://github.com/bubble6767/Adam/commit/a8386150c2516c89c5d64e471a8fd22750bace2f) | `2953624980-prog` | docs(core): 补充环境奖励与动作选择规则注释 |
+| [`64128c5`](https://github.com/bubble6767/Adam/commit/64128c56611999c0a06c043409c0b5f1f7157155) | `bubble6767` | Merge pull request #5 from bubble6767/import/studio |
 
 </details>
 
