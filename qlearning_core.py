@@ -4,6 +4,7 @@ from __future__ import annotations
 import math
 
 WIDTH, HEIGHT = 4, 3
+# 状态按行编号；动作索引依次为上、右、下、左，与界面四方向数值对应。
 WALL, GOAL, BAD, START = 5, 3, 7, 8
 GAMMA = 0.95
 DIRECTIONS = ((-1, 0), (0, 1), (1, 0), (0, -1))
@@ -26,6 +27,7 @@ def move(s, a):
 
 
 def reward(s):
+    # 终点奖励叠加步进代价，因此实际奖励分别为 +0.96 和 -1.04。
     return -0.04 + (1 if s == GOAL else -1 if s == BAD else 0)
 
 
@@ -42,6 +44,7 @@ def expected(s, a, values):
 
 
 def reference():
+    # 值迭代仅提供评估参照；训练时的动作选择仍由 Q 表与探索率决定。
     values = [0.0] * 12
     for _ in range(1000):
         updated = values.copy()
@@ -83,6 +86,7 @@ class Learner:
         return ((t ^ (t >> 14)) & mask) / 4294967296
 
     def greedy(self, s, tie_random=False):
+        # 训练可随机打破并列；展示和评估默认取首个并列动作，不消耗随机数。
         best = max(self.q[s])
         ties = [a for a, v in enumerate(self.q[s]) if abs(v - best) < 1e-12]
         return ties[int(self.random() * len(ties)) if tie_random else 0]
